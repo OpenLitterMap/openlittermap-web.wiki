@@ -14,7 +14,10 @@ $table->integer('butts')->unsigned()->nullable();
 ```
 litterkeys.js
 
-    // add new record, increment "id", and make sure the "key" matches the value of the column created in the migration
+    // add new record
+    // increment "id"
+    // make sure the "key" matches the value of the column created in the migration
+    // Add a comment of the litter string
 
     smoking: [
         { id: 0, key: 'butts' }, // Cigarette/Butts 
@@ -42,4 +45,22 @@ resources/js/langs/en/litter.json
    if ($smoking->butts) {
        $smoking_string .= 'Cigarette/Butts: ' . $smoking->butts; // todo - add translation keys here
    }
+```
+
+5. Add the data to the Export class
+
+```
+
+CreateCSVExport.php
+
+// 1. Add the column to the headings
+
+// Smoking
+'cigaretteButts', // this is what the user will see in the CSV header. It does not need to match the column you defined earlier.
+
+// 2. During the loop, add the value to this column if it exists
+
+// Smoking
+$row->smoking ? $row->smoking->butts : null,
+
 ```
