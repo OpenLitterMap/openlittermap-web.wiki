@@ -39,13 +39,9 @@ resources/js/langs/en/litter.json
 
 4. Listeners/AddTags/CompileResultsString.php
 
-// todo - there is some duplication here with CompileResultsString.php command. We need to extract the code and share it 
+On each model, eg Smoking.php, we need to make the new column mass assignable
 
-```
-   if ($smoking->butts) {
-       $smoking_string .= 'Cigarette/Butts: ' . $smoking->butts; // todo - add translation keys here
-   }
-```
+and add it to the `types ()` function so it can be added to the `photo.result_string` after verification so it can be translated.
 
 5. Add the data to the Export class
 
