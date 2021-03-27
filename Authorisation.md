@@ -2,6 +2,6 @@ Different users of OpenLitterMap have various levels of access to update data an
 
 ```
 Superadmin - all
-Admin - can update tags and boxes
-Boxer - can create boxes
+Admin - update tags, update boxes
+Helper - create boxes, update tags
 ```
