@@ -1,4 +1,4 @@
-# How to add new tags
+# How to add new tags/brands
 
 1. Add column to category table
 
@@ -20,7 +20,7 @@ litterkeys.js
     // Add a comment of the litter string
 
     smoking: [
-        { id: 0, key: 'butts' }, // Cigarette/Butts 
+        'butts', // Cigarette/Butts 
     ]
 ```
 
@@ -42,6 +42,8 @@ resources/js/langs/en/litter.json
 On each model, eg Smoking.php, we need to make the new column mass assignable
 
 and add it to the `types ()` function so it can be added to the `photo.result_string` after verification so it can be translated.
+
+If you're adding a brand, do the same as above in `Brand.php` and add the brand into `getBrands ()` array in `Photo.php` 
 
 5. Add the data to the Export class
 
