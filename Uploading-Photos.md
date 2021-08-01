@@ -15,3 +15,8 @@ Images are uploaded to S3 on production, or they will be saved locally if you ar
 # Reverse Geocoding
 After extracting the GPS, we make a reverse geocode request to get the available address data from OpenStreetMap <3. These keys are values are saved to OLM, which we iterate over to extract the Country, State and City strings to build our list of locations. As users upload photos to OLM, these values are used to populate our list of locations dynamically. However, there are inconsistencies with OSM data and our implementation does not always classify locations into our 3 location types (Country, State and City). More research is needed here.
 
+# Verification
+To achieve good quality data that can train our AI, all of photos are currently being manually verified. Read more about [The Verification Process](https://github.com/OpenLitterMap/openlittermap-web/wiki/Verification-Process)
+
+# XP (experience points)
++1 xp is given for image uploaded
