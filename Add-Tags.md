@@ -37,28 +37,4 @@ resources/js/langs/en/litter.json
 
 ```
 
-4. Listeners/AddTags/CompileResultsString.php
-
-On each model, eg Smoking.php, we need to make the new column mass assignable
-
-and add it to the `types ()` function so it can be added to the `photo.result_string` after verification so it can be translated.
-
-If you're adding a brand, do the same as above in `Brand.php` and add the brand into `getBrands ()` array in `Photo.php` 
-
-5. Add the data to the Export class
-
-```
-
-CreateCSVExport.php
-
-// 1. Add the column to the headings
-
-// Smoking
-'cigaretteButts', // this is what the user will see in the CSV header. It does not need to match the column you defined earlier.
-
-// 2. During the loop, add the value to this column if it exists
-
-// Smoking
-$row->smoking ? $row->smoking->butts : null,
-
-```
+4. On each model, eg Smoking.php, we need to add the new tag to the `types ()` method. If you're adding a brand, do the same as above in `Brand.php`.
