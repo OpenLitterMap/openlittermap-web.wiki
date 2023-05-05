@@ -1,10 +1,6 @@
-**Currently under construction**
+Thank you for visiting the openlittermap-web wiki!
 
-Welcome to the openlittermap-web wiki!
-
-[How to add new tags](https://github.com/OpenLitterMap/openlittermap-web/wiki/Add-Tags)
-
-[The Verification Process](https://github.com/OpenLitterMap/openlittermap-web/wiki/Verification-Process)
+We have just started with documentation. It's an area we would love some help with.
 
 [Some test-documentation](https://github.com/OpenLitterMap/openlittermap-web/wiki/Testing-the-app,-the-web-and-the-download)
 
