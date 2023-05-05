@@ -1,5 +1,6 @@
 # Developers
 ## Backend
+- [How to add tags](https://github.com/OpenLitterMap/openlittermap-web/wiki/Add-Tags)
 
 ## Frontend (web)
 
