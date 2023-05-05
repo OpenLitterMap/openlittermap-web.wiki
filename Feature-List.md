@@ -1,11 +1,18 @@
-# Sign in / Sign up
-...
-# Photo Uploading (`PhotosController`)
+# Photo Uploading (`PhotosController@store`)
 ## A logged in user uploads a picture
-A few things happen when a user uploads a photo:
-* The uploaded file is validated, it should be an image, and it should contain location data (use geoimgr.com for testing/development).
-* The user gets an error/notification if they try to upload the same photo twice.
-* Upload request is logged on the photos channel.
+
+* The file is validated. 
+** The file should be an image
+
+* Upload request is logged on the photos channel
+
+** Next, we extract the EXIF data and check it for GPS keys.
+*** If no GPS keys are found, a 500 error is thrown and the process is aborted.
+
+* We check all of the users uploads and make sure the photo was not already uploaded.
+** We do this by checking the `dateTime` stamp the image was taken at.
+** The user will get an error if they try to upload the same photo twice.
+
 * The user's `has_uploaded` field becomes `true`.
 * The photo is resized to 500 x 500 dimensions.
 * The photo is stored in a filesystem according to its creation date: year/month/day/fileHashName.jpg.
