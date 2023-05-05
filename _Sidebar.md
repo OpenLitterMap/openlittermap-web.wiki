@@ -4,14 +4,12 @@
 - [How to add new tag columns to the database](https://github.com/OpenLitterMap/openlittermap-web/wiki/Add-Tags)
 - [Upload Process](https://github.com/OpenLitterMap/openlittermap-web/wiki/Feature-List)
 
-## Frontend (web)
-
-## Mobile
+## Frontend
 
 ## Testing
 - [A Few Words From Fred](https://github.com/OpenLitterMap/openlittermap-web/wiki/Testing-the-app,-the-web-and-the-download)
 
-# General
+# General Use
 
 # Locations
 - [Types of Locations](https://github.com/OpenLitterMap/openlittermap-web/wiki/Locations)
