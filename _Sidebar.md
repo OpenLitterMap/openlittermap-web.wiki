@@ -2,6 +2,7 @@
 
 # Locations
 - [Types of Locations](https://github.com/OpenLitterMap/openlittermap-web/wiki/Locations)
+- [Creating Locations](https://github.com/OpenLitterMap/openlittermap-web/wiki/Creating-Locations)
 
 # Photos
 - [Uploading](https://github.com/OpenLitterMap/openlittermap-web/wiki/Uploading-Photos)
