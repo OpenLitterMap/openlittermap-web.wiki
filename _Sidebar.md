@@ -18,3 +18,7 @@
 # Tags
  - Categories
  - Tags
+
+# Uploading
+ - [The Verification Process](https://github.com/OpenLitterMap/openlittermap-web/wiki/Verification-Process)
+
