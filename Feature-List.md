@@ -2,16 +2,16 @@
 ## A logged in user uploads a picture
 
 * The file is validated. 
-** The file should be an image
+- The file should be an image
 
 * Upload request is logged on the photos channel
 
-** Next, we extract the EXIF data and check it for GPS keys.
-*** If no GPS keys are found, a 500 error is thrown and the process is aborted.
+* We extract the EXIF data and check it for GPS keys.
+- If no GPS keys are found, a 500 error is thrown and the process is aborted.
 
 * We check all of the users uploads and make sure the photo was not already uploaded.
-** We do this by checking the `dateTime` stamp the image was taken at.
-** The user will get an error if they try to upload the same photo twice.
+- We do this by checking the `dateTime` stamp the image was taken at.
+- The user will get an error if they try to upload the same photo twice.
 
 * The user's `has_uploaded` field becomes `true`.
 * The photo is resized to 500 x 500 dimensions.
