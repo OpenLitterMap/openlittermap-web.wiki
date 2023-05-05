@@ -1,13 +1,14 @@
-# Photo Uploading (`PhotosController@store`)
+# Upload Process (`PhotosController@store`)
 ## A logged in user uploads a picture
 
-* The file is validated. 
+* Request Verification
 - The file should be an image
 
 * Upload request is logged on the photos channel
 
-* We extract the EXIF data and check it for GPS keys.
-- If no GPS keys are found, a 500 error is thrown and the process is aborted.
+* Extra Verification
+- We extract the EXIF data and check it for GPS keys.
+  - If no GPS keys are found, a 500 error is thrown and the process is aborted.
 
 * We check all of the users uploads and make sure the photo was not already uploaded.
 - We do this by checking the `dateTime` stamp the image was taken at.
