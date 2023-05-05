@@ -12,9 +12,9 @@
 
   * todo
 
-#4. Set Picked Up
+# 4. Set Picked Up
 
-#5. Initialise Verification
+# 5. Initialise Verification
 
   * If its a new user, `photo.verification` is set to 0.1
 
