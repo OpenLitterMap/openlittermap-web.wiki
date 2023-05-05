@@ -6,6 +6,9 @@
 
 ## Mobile
 
+## Testing
+- [A Few Words From Fred](https://github.com/OpenLitterMap/openlittermap-web/wiki/Testing-the-app,-the-web-and-the-download)
+
 # General
 
 # Locations
