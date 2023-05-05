@@ -28,10 +28,20 @@
 * We need to move the Users XP to Redis.
 * We need daily, weekly, monthly Leaderboards.
 
-# 5. Dispatch Notifications
+# 5. Dispatch Events & Notifications
 
-* After everything is done, we should dispatch all notifications last.
+* After everything is done, we should dispatch these last.
   - Image Uploaded
+    - AddLocationContributor
+    - IncreaseLocationTotalPhotos
+    - IncreaseTeamTotalPhotos
+      - This data needs to move to Redis
+
   - Locations Created should move here
+
   - Increment PhotosPerMonth
-    - We also need PhotosPerDay
+    - IncrementCountryMonth
+    - IncrementStateMonth
+    - IncrementCityMonth
+
+  - We also need PhotosPerDay, per week and more.
