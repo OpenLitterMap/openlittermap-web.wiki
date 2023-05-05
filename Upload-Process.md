@@ -1,5 +1,6 @@
-# Upload Process (`PhotosController@store`)
-## A logged in user uploads a picture
+`PhotosController@store`
+
+# A logged in user uploads a picture
 
 * Request Verification
 - The file should be an image
