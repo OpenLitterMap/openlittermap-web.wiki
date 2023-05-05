@@ -1,3 +1,10 @@
+# Developers
+## Backend
+
+## Frontend (web)
+
+## Mobile
+
 # General
 
 # Locations
