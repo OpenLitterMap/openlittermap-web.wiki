@@ -26,18 +26,28 @@ Currently being refactored to Uploads\UploadPhotoController
     * We duplicate the upload with a resized image of 500x500 dimensions for the OpenLitterAI.
         - This should be done asynchronously after everything else has been done.
 
-# 3. Check For Locations
+# 3. Get GPS & Check For Locations
 
-* Create New Locations
-  - If a new location is created, we fire these events: `NewCountryAdded`, `NewStateAdded`, and `NewCityAdded`.
-  - These need to move to after the Photo was created.
+  * Convert EXIF values to lat/lon.
 
-# 4. Update Leaderboards & XP.
+  * Reverse Geocode the coordinates at OpenStreetMap to get an address.
+    * Use OpenStreetMap address values to populate list of locations at OpenLitterMap.
+      - If a new location is created, we fire these events: `NewCountryAdded`, `NewStateAdded`, and `NewCityAdded`.
+      - These need to move to after the Photo was created.
 
-* We need to move the Users XP to Redis.
-* We need daily, weekly, monthly Leaderboards.
+# 4. Create the `Photo`
+  - Preprocess
+    - Get device model (eg. iPhone 13 Pro / Android Samsung X)
+    - Convert the coordinates into a geohash
+  - Create the record on the `photos` table.
 
-# 5. Dispatch Events & Notifications
+# 5. Update Leaderboards & XP.
+
+  * We need to move the Users XP to Redis.
+
+  * We need daily, weekly, monthly Leaderboards.
+
+# 6. Dispatch Events & Notifications
 
 * After everything is done, we should dispatch these last.
   - Image Uploaded
