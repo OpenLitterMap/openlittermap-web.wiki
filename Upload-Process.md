@@ -1,3 +1,6 @@
+# PhotosController@store
+Currently being refactored to Uploads\UploadPhotoController
+
 # 1. Verification
 
 * Request Verification
