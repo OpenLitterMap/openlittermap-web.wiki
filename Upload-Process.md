@@ -18,9 +18,12 @@ Currently being refactored to Uploads\UploadPhotoController
 
 # 2. Upload the Photo
 
-* We use AWS S3 on production, DigitalOcean on staging, and `public/local-uploads/` on development/testing environments.
-* The photo is resized to 500 x 500 dimensions for the OpenLitterAI.
-  - The photo is stored in a filesystem according to its creation date: year/month/day/fileHashName.jpg
+## Actions Used
+  - UploadPhotoAction x2
+    * We use AWS S3 on production, DigitalOcean on staging, and `public/local-uploads/` locally.
+    * Creates the filepath in `year/month/day/fileHashName.jpg` format.
+    * Uploads the photo.
+    * We duplicate the upload with a resized image of 500x500 dimensions for the OpenLitterAI.
 
 # 3. Check For Locations
 
