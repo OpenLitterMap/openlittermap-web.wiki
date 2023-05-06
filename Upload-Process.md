@@ -3,9 +3,11 @@
 * Request Verification
   - The file should be an image
 
-* Extra Verification
+* Check for GPS
   - We extract the EXIF data and check it for GPS keys.
     - If no GPS keys are found, a 500 error is thrown and the process is aborted.
+  - We then test for empty "0/0" values, which we believe can be introduced when transferring images across devices.
+    - If no GPS values are found, a 500 error is thrown with this information.
 
 * Check For Duplicates
   - We check the `dateTime` the image was taken at.
