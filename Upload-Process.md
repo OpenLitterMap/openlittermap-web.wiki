@@ -24,6 +24,7 @@ Currently being refactored to Uploads\UploadPhotoController
     * Creates the filepath in `year/month/day/fileHashName.jpg` format.
     * Uploads the photo.
     * We duplicate the upload with a resized image of 500x500 dimensions for the OpenLitterAI.
+        - This should be done asynchronously after everything else has been done.
 
 # 3. Check For Locations
 
