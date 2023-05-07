@@ -10,6 +10,7 @@
   - All users are ranked by their total XP they have accumulated since their account on OLM was created.
  
 ## Country Leaderboards
+  - Every Location on OLM has its own independent leaderboard.
   - Every Country has its own Leaderboard. If you have 1000xp in your country and travel to a new country, you will start with 0xp.
   - Your total XP is a sum of all of your Country XPs.
 
@@ -17,7 +18,8 @@
   - Every State has its own leaderboard. If you are uploading from California and move to Texas, you will start with 0px.
  
 ## City Leaderboards
-  - Every Location on OLM has its own independent leaderboard.
+  - Every City on OLM also has its own independent leaderboard.
+
 
 ## NEW! Time-series Leaderboards
 
