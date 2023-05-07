@@ -1,8 +1,8 @@
 # Experience Points
 
-Every time you upload a photo, you earn +1 XP (Experience Point)
-For every piece of litter you tag, you earn +1 XP per tag
-Admins also earn XP for helping to verify data.
+- Every time you upload a photo, you earn +1 XP (Experience Point)
+- For every piece of litter you tag, you earn +1 XP per tag
+- Admins also earn XP for helping to verify data.
 
 # Types of Leaderboards
 
