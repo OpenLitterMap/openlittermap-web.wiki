@@ -22,7 +22,5 @@
 
 
 ## NEW! Time-series Leaderboards
-
-  - This feature is not released yet but its in development.
   - As well as the above, which account for the total XP collected in each location, we are introducing time-series leaderboards.
-  - Every location type and the global leaderboard will soon by filterable by every day, month, and year.
+  - Every location type and the global leaderboard is filterable by every day, month, and year.
